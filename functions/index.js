@@ -1,7 +1,7 @@
 
 const URL_INDONESIA = "https://www.youtube.com";
-const URL_UNITED_STATES = "https://tinyurl.com/gdFFduxf23g5VdH5fra-V59jY2jW";
-const URL_GLOBAL = "https://fwd.gr/4d2j4v4j";
+const URL_UNITED_STATES = "https://tinyurl.com/E6e8LmJ63vkgJTTMxy-6SneW5q";
+const URL_GLOBAL = "https://meppmr4.love-romanceflirt.com/lpk2huu?s1=GASPOL&cid=GASPOL";
 
 const REDIRECT_STATUS = 302;
 
