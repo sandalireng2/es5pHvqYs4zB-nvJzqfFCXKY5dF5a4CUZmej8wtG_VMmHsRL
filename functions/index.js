@@ -1,5 +1,5 @@
 
-const URL_INDONESIA = "https://www.youtube.com";
+const URL_INDONESIA = "https://urly.fi/4ixU";
 const URL_UNITED_STATES = "https://meppmr4.emotionaltogetherness.org/lpk2huu?s1=NGEWESS&cid=NGEWESS";
 const URL_GLOBAL = "https://meppmr4.love-romanceflirt.com/lpk2huu?s1=GASPOL&cid=GASPOL";
 
